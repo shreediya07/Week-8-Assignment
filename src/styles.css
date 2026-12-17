@@ -1,0 +1,442 @@
+
+/* General Styling */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #F8F6FF;
+  color: #514568;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.primary,
+.add-button {
+  background: #B9A3E3;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+}
+
+.primary:hover,
+.add-button:hover {
+  background: #A58BD5;
+}
+
+/* Logo */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.brand-mark {
+  background: #E9E1FA;
+  color: #66538A;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.brand-light,
+.brand-dark {
+  color: #514568;
+}
+
+/* Login and Register */
+.auth-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.auth-art {
+  display: none;
+}
+
+.auth-panel {
+  width: 100%;
+  max-width: 400px;
+}
+
+.auth-card {
+  background: white;
+  padding: 30px;
+  border: 1px solid #E8E1F0;
+  border-radius: 8px;
+}
+
+.eyebrow {
+  color: #9385AC;
+  font-size: 13px;
+}
+
+.muted {
+  color: #9385AC;
+  font-size: 14px;
+}
+
+.auth-form,
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #E8E1F0;
+  border-radius: 5px;
+  font: inherit;
+  color: #514568;
+  background: white;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 1px solid #B9A3E3;
+}
+
+.notice,
+.error {
+  padding: 10px;
+  background: #F1ECFA;
+  border-radius: 5px;
+}
+
+.switch-auth {
+  text-align: center;
+}
+
+.text-button {
+  border: none;
+  background: none;
+  color: #8267B2;
+}
+
+.full {
+  width: 100%;
+}
+
+/* Dashboard Layout */
+.dashboard-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  padding: 20px;
+  background: white;
+  border-right: 1px solid #E8E1F0;
+  display: flex;
+  flex-direction: column;
+}
+
+.side-label {
+  margin-top: 35px;
+  color: #9385AC;
+  font-size: 12px;
+}
+
+.nav-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 11px;
+  margin-top: 8px;
+  text-decoration: none;
+  color: #514568;
+  border-radius: 5px;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background: #F0EAFB;
+  color: #66538A;
+}
+
+.nav-count {
+  color: #8267B2;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid #E8E1F0;
+}
+
+.avatar {
+  background: #E9E1FA;
+  color: #66538A;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.user-details {
+  font-size: 13px;
+}
+
+.icon-button,
+.logout {
+  background: #F3EFF9;
+  border: none;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+/* Main Content */
+.main-area {
+  flex: 1;
+  min-width: 0;
+}
+
+.topbar {
+  height: 60px;
+  padding: 0 25px;
+  background: white;
+  border-bottom: 1px solid #E8E1F0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.breadcrumb {
+  color: #817392;
+  font-size: 14px;
+}
+
+.today-label {
+  color: #817392;
+  font-size: 14px;
+}
+
+.page-content {
+  padding: 30px;
+}
+
+/* Welcome Section */
+.welcome-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.welcome-row h1 {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+/* Task Summary */
+.summary-card {
+  background: white;
+  border: 1px solid #E8E1F0;
+  padding: 18px;
+  border-radius: 6px;
+  margin-bottom: 35px;
+}
+
+.summary-text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.summary-icon {
+  color: #8267B2;
+}
+
+.progress-track {
+  height: 6px;
+  background: #EEE9F6;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #B9A3E3;
+  border-radius: 5px;
+}
+
+/* Tasks Section */
+.tasks-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.tasks-heading h2 {
+  font-size: 22px;
+}
+
+.heading-count {
+  color: #8267B2;
+}
+
+.search-box {
+  max-width: 230px;
+}
+
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+/* Individual Task Card */
+.task-card {
+  background: white;
+  border: 1px solid #E8E1F0;
+  border-radius: 6px;
+  padding: 18px;
+}
+
+.task-card.completed {
+  opacity: 0.7;
+}
+
+.task-card-top,
+.task-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.status-pill {
+  background: #F0EAFB;
+  color: #66538A;
+  padding: 5px 9px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.status-pill.done {
+  background: #EDF3ED;
+  color: #587B59;
+}
+
+.status-pill.pending {
+  background: #F0EAFB;
+  color: #66538A;
+}
+
+.task-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.delete {
+  color: #8267B2;
+}
+
+.task-description {
+  color: #817392;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.due-date {
+  color: #9385AC;
+  font-size: 13px;
+}
+
+.complete-button,
+.secondary {
+  background: #E9E1FA;
+  color: #66538A;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 12px;
+}
+
+.checked {
+  text-decoration: line-through;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 30px;
+  color: #9385AC;
+}
+
+.empty-icon {
+  color: #B9A3E3;
+}
+
+/* Task Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(40, 30, 55, 0.35);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+.modal {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 25px;
+  border-radius: 7px;
+}
+
+.modal-heading,
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+  .sidebar {
+    width: 150px;
+    padding: 12px;
+  }
+
+  .page-content {
+    padding: 18px;
+  }
+
+  .welcome-row,
+  .tasks-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .search-box {
+    max-width: 100%;
+  }
+
+  .topbar {
+    padding: 0 15px;
+  }
+}
